@@ -1,0 +1,6 @@
+{
+  "name": "Cristal Cómics — Teatro Dimensional & 8 Leyes Studio",
+  "description": "Visualizador, editor y verificador determinista de recetas de Cristal Cómics guiado por las 8 leyes herméticas y el Teatro Dimensional de Javier Alberto Abreu Molina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
